@@ -1,0 +1,17 @@
+
+model:
+  name: YOLO26s
+  task: segment
+  weights: weights/best.pt
+
+inference:
+  image_size: 640
+  confidence_threshold: 0.05
+  device: cpu
+
+output:
+  masks: true
+  polygon_contours: true
+  bounding_boxes: false
+  labels: true
+  confidence_scores: true
